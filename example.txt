@@ -1,0 +1,3 @@
+hello, this is a sample text written to the file!
+this is the second line of text.
+cd "/Users/shhubhamkumarsingh/Desktop/c++code/" && g++ filehandling8.cpp -o filehandling8 && "/Users/shhubhamkumarsingh/Desktop/c++code/"filehandling8
